@@ -1,16 +1,23 @@
-## Hi there 👋
+# Olá, eu sou a Beatriz! 👋
 
-<!--
-**bfl22/bfl22** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudante de **Engenharia de Software** no [Inatel](https://inatel.br), com formação técnica em Desenvolvimento de Sistemas pela [ETE FMC](https://etefmc.com.br/). Tenho experiência em suporte técnico e análise de sistemas, além de projetos acadêmicos com front-end, back-end, APIs e bancos de dados.
 
-Here are some ideas to get you started:
+## 🎯 Áreas de interesse
+- Desenvolvimento de software e engenharia de software
+- Back-end, APIs e bancos de dados
+- Integração entre software e hardware
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Linguagens e tecnologias
+**Linguagens:** C · C++ · C# · Java · Python · JavaScript
+**Web:** HTML · CSS · React
+**Banco de dados:** MySQL · PostgreSQL
+**Ferramentas:** Git · GitHub · Jira Service Management
+
+## 🌱 Quero me aprofundar em
+- Bancos de Dados (modelagem, SQL avançado e otimização de consultas)
+- Desenvolvimento Web
+- Desenvolvimento Mobile
+
+## 📫 Contato
+- LinkedIn: [linkedin.com/in/beatriz-fornereto](https://linkedin.com/in/beatriz-fornereto)
+- E-mail: beatriz.fornereto@gmail.com
